@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # DevScope — AI-Powered Developer Intelligence & Career Growth Platform
 
 DevScope consolidates a developer's GitHub engineering footprint, competitive programming statistics, verified technical skills, and career targets into a unified intelligence platform.
@@ -150,3 +151,6 @@ npm run dev
 1. Never fabricate user statistics as real data. Unconnected integrations show honest connection states and empty states.
 2. Missing GitHub evidence is never equated to lack of knowledge — skill states distinguish `DEMONSTRATED`, `PARTIALLY_DEMONSTRATED`, `INSUFFICIENT_EVIDENCE`, and `SELF_REPORTED`.
 3. OAuth tokens and passwords never leave the Spring Boot security boundary and are never forwarded to the Python AI service.
+=======
+# devscope
+>>>>>>> a54846246a04815da75d355b7e8e71826bcce52a
