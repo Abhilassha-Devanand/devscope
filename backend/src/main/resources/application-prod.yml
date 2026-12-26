@@ -1,0 +1,20 @@
+# Production overrides (activate with SPRING_PROFILES_ACTIVE=prod)
+spring:
+  datasource:
+    url: jdbc:mysql://${DB_HOST}:${DB_PORT:3306}/${DB_NAME}?useSSL=true&requireSSL=true&serverTimezone=UTC&characterEncoding=UTF-8
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+  flyway:
+    enabled: true
+
+app:
+  password-reset:
+    expose-dev-token: false
+
+logging:
+  level:
+    root: WARN
+    com.devscope: INFO
